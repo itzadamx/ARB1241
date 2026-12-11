@@ -121,9 +121,10 @@ async function renderStory(site, id) {
 
   const sidebarList = document.getElementById('sidebar-list');
   if (sidebarList) {
-    const items = [
-      { href: '#video', label: site.sidebar.video },
-    ];
+    const items = [];
+    if (story.video) {
+      items.push({ href: '#video', label: site.sidebar.video });
+    }
     if (story.storyParagraphs && story.storyParagraphs.length) {
       items.push({ href: '#story', label: site.sidebar.story });
     }
@@ -204,16 +205,14 @@ async function renderStory(site, id) {
       </section>
     ` : '';
 
-    const videoHTML = `
+    const videoHTML = story.video ? `
       <section id="video" class="fade-in">
         <h2>${escapeHTML(site.sidebar.video)}</h2>
-        ${story.video ? `
         <div class="video-embed">
           <iframe src="${story.video}" title="${escapeHTML(story.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
         </div>
-        ` : `<p class="video-placeholder-note">سيُضاف رابط الفيديو قريباً.</p>`}
       </section>
-    `;
+    ` : '';
 
     const storyHTML = (story.storyParagraphs && story.storyParagraphs.length) ? `
       <section id="story" class="fade-in">
