@@ -1,0 +1,39 @@
+{
+  "brand": {
+    "icon": "AR",
+    "arabicLabel": "اللغة العربية 1241",
+    "name": "Adam Daabaz"
+  },
+  "nav": {
+    "home": "الرئيسية"
+  },
+  "themeToggleLabel": "تبديل الوضع الداكن",
+  "navToggleLabel": "تبديل القائمة",
+  "hero": {
+    "title": "معرض فروض ARB1241"
+  },
+  "home": {
+    "sectionTitle": "اختر فرضاً",
+    "readStoryLabel": "اقرأ القصة"
+  },
+  "sidebar": {
+    "contentsLabel": "المحتويات",
+    "video": "فيديو",
+    "story": "القصة",
+    "summary": "الملخص",
+    "vocab": "مفردات جديدة",
+    "images": "صور",
+    "themes": "الأفكار والعبر",
+    "references": "المراجع",
+    "allStories": "كل القصص"
+  },
+  "dialectToggle": {
+    "fusha": "بالفصحى",
+    "darija": "بالدارجة المغربية"
+  },
+  "vocabTable": {
+    "arabic": "الكلمة",
+    "meaning": "المعنى"
+  },
+  "footer": "اللغة العربية 1241 · موقع القصص الثلاث"
+}
